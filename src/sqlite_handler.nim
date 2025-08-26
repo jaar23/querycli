@@ -109,7 +109,6 @@ proc listTableColumns*(db: DbConn, tableName: string): SqlResult[seq[SqliteDbCol
   except:
     result.error = getCurrentExceptionMsg()
 
-
 # proc tbColor*(table: string): string =
 #   let text = ansiBackgroundColorCode(colBlue) & ansiForegroundColorCode(colWhite) &
 #     table & ansiResetCode
